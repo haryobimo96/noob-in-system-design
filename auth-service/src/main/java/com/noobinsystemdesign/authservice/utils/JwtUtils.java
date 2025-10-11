@@ -11,7 +11,7 @@ import java.util.Map;
 import lombok.RequiredArgsConstructor;
 
 @RequiredArgsConstructor
-public class JwtBuilder {
+public class JwtUtils {
     private SecurityProperties securityProperties;
 
     public String buildToken(User user) {
