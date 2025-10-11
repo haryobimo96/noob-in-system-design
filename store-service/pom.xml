@@ -11,7 +11,7 @@
 	<groupId>com.noobinsystemdesign</groupId>
 	<artifactId>storeservice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Store Service</name>
+	<name>store-service</name>
 	<description>Store Service</description>
 	<url/>
 	<licenses>
